@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="24dp">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Hora de início" />
+
+    <TimePicker
+        android:id="@+id/timePickerStart"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:timePickerMode="spinner" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Hora de término" />
+
+    <TimePicker
+        android:id="@+id/timePickerEnd"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:timePickerMode="spinner" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Intervalo (minutos)" />
+
+    <EditText
+        android:id="@+id/editTextInterval"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:inputType="number"
+        android:hint="Ex: 30" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Repetição"
+        android:layout_marginTop="16dp" />
+
+    <RadioGroup
+        android:id="@+id/radioGroupRepeat"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content">
+
+        <RadioButton
+            android:id="@+id/radioDailyAlarm"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Todo dia"
+            android:checked="true" />
+
+        <RadioButton
+            android:id="@+id/radioOnceAlarm"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Só hoje" />
+
+    </RadioGroup>
+
+    <Button
+        android:id="@+id/btnStartAlarms"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Iniciar Alarmes"
+        android:layout_marginTop="16dp" />
+
+    <Button
+        android:id="@+id/btnStopAlarms"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Parar Todos"
+        android:layout_marginTop="8dp" />
+
+</LinearLayout>
